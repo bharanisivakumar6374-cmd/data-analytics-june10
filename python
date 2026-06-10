@@ -1,0 +1,43 @@
+import pandas as pd
+
+data = [
+    ['Arun', 20, 'Male', 'Chennai', '12 MG Road', 'Laptop', 55000],
+    ['Priya', 21, 'Female', 'Delhi', '45 Park Street', 'Mobile', 25000],
+    ['Karan', 22, 'Male', 'Mumbai', '78 Hill View', 'Headphones', 3000],
+    ['Sneha', 20, 'Female', 'Bangalore', '21 Lake Road', 'Smart Watch', 5000],
+    ['Rahul', 23, 'Male', 'Hyderabad', '56 Green Avenue', 'Keyboard', 1500],
+    ['Anita', 21, 'Female', 'Pune', '90 City Center', 'Tablet', 18000],
+    ['Vijay', 24, 'Male', 'Chennai', '44 Anna Nagar', 'Mouse', 800],
+    ['Meena', 22, 'Female', 'Delhi', '67 Rose Colony', 'Monitor', 12000],
+    ['Ravi', 25, 'Male', 'Mumbai', '32 Ocean Street', 'Printer', 8500],
+    ['Divya', 23, 'Female', 'Bangalore', '15 Tech Park', 'Camera', 45000],
+    ['Suresh', 26, 'Male', 'Hyderabad', '11 River Road', 'Speaker', 3500],
+    ['Kavya', 21, 'Female', 'Pune', '29 Flower Street', 'Power Bank', 1200],
+    ['Ajay', 27, 'Male', 'Chennai', '88 Gandhi Road', 'SSD', 6000],
+    ['Nisha', 24, 'Female', 'Delhi', '54 Green Park', 'Router', 2500],
+    ['Manoj', 28, 'Male', 'Mumbai', '71 Palm Avenue', 'Gaming Chair', 15000],
+    ['Pooja', 22, 'Female', 'Bangalore', '39 Silver Lane', 'Projector', 22000],
+    ['Deepak', 29, 'Male', 'Hyderabad', '66 Sunrise Colony', 'Drone', 50000],
+    ['Latha', 23, 'Female', 'Pune', '13 Moon Street', 'Microphone', 4000],
+    ['Arvind', 30, 'Male', 'Chennai', '25 Beach Road', 'TV', 65000],
+    ['Neha', 25, 'Female', 'Delhi', '80 Metro Lane', 'AC', 42000],
+    ['Ramesh', 31, 'Male', 'Mumbai', '99 Royal Street', 'Refrigerator', 38000],
+    ['Swathi', 24, 'Female', 'Bangalore', '47 Garden Road', 'Washing Machine', 29000],
+    ['Ganesh', 32, 'Male', 'Hyderabad', '58 King Avenue', 'Fan', 2500],
+    ['Anu', 26, 'Female', 'Pune', '10 Hill Street', 'Iron Box', 1800],
+    ['Kiran', 27, 'Male', 'Chennai', '92 Temple Road', 'Mixer Grinder', 5500],
+    ['Preethi', 23, 'Female', 'Delhi', '61 Lake View', 'Vacuum Cleaner', 9000],
+    ['Lokesh', 28, 'Male', 'Mumbai', '73 Park Avenue', 'Oven', 14000],
+    ['Harini', 22, 'Female', 'Bangalore', '84 Sky Road', 'Air Purifier', 11000],
+    ['Prakash', 29, 'Male', 'Hyderabad', '17 Blue Street', 'Smart TV', 47000],
+    ['Sangeetha', 24, 'Female', 'Pune', '36 Pearl Colony', 'Bluetooth Speaker', 3200]
+]
+
+
+df = pd.DataFrame(
+    data,
+    columns=['Name', 'Age', 'Gender', 'City', 'Address', 'Order', 'Price']
+)
+
+# Display dataset
+print(df)
